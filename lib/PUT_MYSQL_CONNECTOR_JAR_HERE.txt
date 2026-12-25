@@ -1,0 +1,1 @@
+Download mysql-connector-j (.jar, platform independent) from dev.mysql.com and copy it into this folder.
